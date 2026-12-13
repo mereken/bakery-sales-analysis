@@ -30,8 +30,8 @@
 
 ## Данные и инструменты
 
-- Данные: [название набора и ссылка на источник], 2023-2024 годы.
-- Инструменты: Power BI Desktop, DAX, [Power Query, если использовала].
+- Данные: https://www.kaggle.com/datasets/sdcloud/historical-bakery-sales-dataset/data, 2023-2024 годы.
+- Инструменты: Power BI Desktop, DAX.
 
 ## Файлы
 
